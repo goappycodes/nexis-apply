@@ -1,0 +1,31 @@
+<!--
+  "Apply for 2027" button for the NEXIS website (nexisschool.com).
+  Styled to the NEXIS Brand Kit CTA rule: fully pill-shaped, solid Red #EC3A5D,
+  white Poppins SemiBold label, words + arrow centred as one group.
+  Paste it where the button should appear and change the href to wherever
+  the portal is deployed (e.g. https://apply.nexisschool.com).
+-->
+<a class="nexis-apply-btn" href="https://apply.nexisschool.com/" target="_blank" rel="noopener">
+  Apply for 2027 <span aria-hidden="true">&rarr;</span>
+</a>
+
+<style>
+  .nexis-apply-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 30px;
+    border-radius: 999px;
+    background: #EC3A5D;
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: background 0.15s ease, transform 0.05s ease;
+  }
+  .nexis-apply-btn:hover { background: #d02a4b; }
+  .nexis-apply-btn:active { transform: translateY(1px); }
+</style>

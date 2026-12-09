@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Secrets: never commit real keys (use .env.example as the template)
+.env
+.env.*
+!.env.example
+
+# Local development database and uploads (contain student data)
+data/
+
+# Local tooling and internal documents
+.claude/
+*.docx
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,48 @@
+/* Admin panel additions on top of styles.css (NEXIS brand tokens) */
+.admin-wrap { max-width: 1280px; margin: 0 auto; padding: 28px 16px 80px; }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; border-bottom: 1px solid var(--hair); margin-bottom: 22px; }
+.tab { background: none; border: 0; padding: 10px 14px; font-family: var(--sans); font-weight: 600; color: var(--gray); cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.tab.active { color: var(--black); border-bottom-color: var(--red); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 22px; }
+.stat { background: var(--white); border: 1px solid var(--hair); border-radius: var(--radius); padding: 16px 18px; }
+.stat .n { font-family: var(--sans); font-size: 28px; font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.stat .l { font-size: 12.5px; color: var(--gray); }
+.toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
+.toolbar input, .toolbar select { width: auto; flex: 1 1 200px; padding: 10px 14px; }
+.toolbar select { flex: 0 1 200px; }
+.table-wrap { overflow-x: auto; background: var(--white); border: 1px solid var(--hair); border-radius: var(--radius); }
+table.data { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.data th, table.data td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--hair); vertical-align: top; }
+table.data th { font-size: 11.5px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--gray); font-weight: 600; background: var(--paper-2); white-space: nowrap; }
+table.data td strong { font-weight: 600; }
+table.data tr:last-child td { border-bottom: 0; }
+table.data tbody tr.clickable { cursor: pointer; }
+table.data tbody tr.clickable:hover { background: var(--paper-2); }
+.status-tag { display: inline-block; padding: 4px 11px; border-radius: 999px; font-size: 12px; font-weight: 600; background: var(--paper); color: var(--gray); border: 1px solid var(--hair); white-space: nowrap; }
+.status-tag.paid { background: var(--lime); color: var(--black); border-color: transparent; }
+.status-tag.unpaid { background: var(--paper); color: var(--gray); }
+.status-tag.Submitted { background: var(--white); color: var(--black); }
+.status-tag.UnderReview { background: var(--black); color: var(--white); border-color: var(--black); }
+.status-tag.Shortlisted { background: var(--red); color: var(--white); border-color: var(--red); }
+.drawer-backdrop { position: fixed; inset: 0; background: rgba(17,17,17,.45); z-index: 40; display: flex; justify-content: flex-end; }
+.drawer { background: var(--paper); width: min(820px, 100%); height: 100%; overflow-y: auto; padding: 24px; box-shadow: -10px 0 40px rgba(0,0,0,.2); }
+.drawer-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 18px; }
+.drawer .card h3 { margin-bottom: 14px; }
+.kv { display: grid; grid-template-columns: 170px 1fr; gap: 8px 14px; font-size: 14px; }
+.kv dt { color: var(--gray); }
+.kv dd { margin: 0; word-break: break-word; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.update-admin { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+.update-admin .update-card { background: var(--white); border-color: var(--hair); }
+.update-admin .update-card .cat { color: var(--gray); }
+.update-admin .update-card p { color: var(--body); }
+.update-admin .update-card .actions { margin-top: 10px; padding-top: 10px; }
+.login-card { max-width: 420px; margin: 10vh auto; }
+.empty { padding: 30px; text-align: center; color: var(--gray); }
+.later-note { background: var(--white); border: 1px dashed rgba(17,17,17,.2); border-radius: var(--radius); padding: 22px; color: var(--body); font-size: 14px; }
+.later-note h3 { color: var(--black); }
+@media (max-width: 760px) {
+  .grid-2 { grid-template-columns: 1fr; }
+  .kv { grid-template-columns: 1fr; }
+  .kv dt { margin-top: 6px; }
+}

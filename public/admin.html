@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEXIS Admissions Admin</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/assets/nexis-logo-on-light.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400&family=Poppins:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/admin" aria-label="NEXIS admin home">
+      <img src="/assets/nexis-logo-on-light.png" alt="NEXIS School of Business" width="115" height="40">
+    </a>
+    <div class="topbar-actions">
+      <span class="badge" style="margin:0">Admissions team</span>
+      <button class="btn btn-ghost btn-sm" id="logoutBtn" type="button" hidden>Log out</button>
+    </div>
+  </header>
+  <main id="admin"></main>
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" hidden></div>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

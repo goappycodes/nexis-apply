@@ -1,0 +1,24 @@
+{
+  "name": "nexis-admissions-portal",
+  "version": "1.0.0",
+  "description": "Online admissions portal for NEXIS School of Business (2027 batch)",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@supabase/supabase-js": "^2.120.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.5",
+    "pg": "^8.23.1",
+    "razorpay": "^2.9.6"
+  }
+}
